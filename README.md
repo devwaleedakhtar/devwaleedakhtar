@@ -1,15 +1,14 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=900&color=70A5FD&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Moiz;A+Passionate+Full+Stack+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=900&color=70A5FD&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'Waleed+ Akhtar;A+Passionate+Full+Stack+Engineer" alt="Typing SVG" />
 </h1>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=moizxkhan1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=devwaleedakhtar&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 ---
 ## :brain: About Me
 - :mortarboard: **Full-Stack Engineer**
 - :seedling: Building **end-to-end systems** with **clean design** + **smart automation**
 - :computer: Focused on **scalable**, **reliable**, **data-driven** applications
-- :mailbox: Reach me at **moizkhan.se@gmail.com**
 ---
 ## :hammer_and_spanner: Skills
 ### :art: Frontend
@@ -52,24 +51,19 @@
 ## :bar_chart: GitHub Stats
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=moizxkhan1&show_icons=true&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api?username=devwaleedakhtar&show_icons=true&theme=tokyonight"
     height="180"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=moizxkhan1&layout=compact&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=devwaleedakhtar&layout=compact&theme=tokyonight"
     height="180"
   />
 </p>
 ---
 ## :earth_africa: Connect with Me
-<p>
-  <a href="https://www.linkedin.com/in/moizxkhan1/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/moizxkhan1" target="_blank">
+
+  <a href="https://github.com/devwaleedakhtar" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="mailto:moizkhan.se@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+ 
 </p>
